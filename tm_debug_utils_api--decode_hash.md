@@ -1,5 +1,3 @@
-# decode_hash function (tm_debug_utils_api.h)
-
 Reverses the specified hash into the string that generated it.
 The resulting string is allocated with the specified temporary allocator, or null if the hash was not found.
 Whereas `try_decode_hash` always returns a valid string, this function can be used to check if a string matching the hash was found.
