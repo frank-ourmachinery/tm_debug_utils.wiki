@@ -1,5 +1,3 @@
-# tm_debug_utils_api.h header
-
 This file is the main interface for the debug utilities functions.
 
 # Functions
