@@ -10,7 +10,8 @@ const char* decode_hash(uint64_t hash, struct tm_temp_allocator_i *ta);
 
 `hash`
 
-The hash to try and reverse, this can come from `TM_STATIC_HASH`, any literal string, or any string manually added with `add_hash`.
+The hash to try and reverse, this can come from `TM_STATIC_HASH`, any literal string, or any string manually added with 
+[add_hash](https://github.com/frank-ourmachinery/tm_debug_utils/wiki/tm_debug_utils_api--add_hash).
 
 `ta`
 
